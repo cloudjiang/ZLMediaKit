@@ -41,3 +41,5 @@
 /Android/.idea/
 /Android/app/src/main/cpp/libs_export/
 /3rdpart/media-server/.idea/
+config.bat
+node_modules
