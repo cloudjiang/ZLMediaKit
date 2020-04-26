@@ -45,3 +45,5 @@
 /build/
 /3rdpart/media-server/.idea/
 /ios/
+config.bat
+node_modules
